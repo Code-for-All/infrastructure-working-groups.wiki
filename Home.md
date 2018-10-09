@@ -2,14 +2,14 @@ Results from the Code for All summit 2018 as a starting point for topical workin
 
 Topics:
 
-- [[hosting infrastructure]]
+- [[hosting]]
 
-- promotion
+- [[promotion]]
 
-- organizing
+- [[organization]]
 
-- design principles, coding standards and workflow
+- [[design principles, coding standards and workflow]]
 
-- overviews
+- [[overviews]]
 
-- business models
+- [[business models]]

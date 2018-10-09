@@ -10,7 +10,7 @@ Topics:
 
 - [[design principles, coding standards and workflow]]
 
-- [[overviews]]
+- [[overviews and reuse]]
 
 - [[business models]]
 

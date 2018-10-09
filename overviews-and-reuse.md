@@ -4,7 +4,7 @@ Opportunities: Software (as a Service) and API catalog, list of live servers
 
 ## Brigades
 
-## CfAPI, OGP Toolbox, Clarity Use Cases, Code for X project overview pages
+## CfAPI, OGP Toolbox, Clarity Use Cases, Code for X project overview pages, civictech.guide
 
 ## civic.json, publiccode.yml, (Taiwan format)
 

@@ -2,7 +2,7 @@ Results from the Code for All summit 2018 as a starting point for topical workin
 
 Topics:
 
-- hosting
+- [[hosting infrastructure]]
 
 - promotion
 

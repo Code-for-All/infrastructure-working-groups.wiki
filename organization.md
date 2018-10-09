@@ -1,3 +1,5 @@
+Opportunities: Volunteer Management System, formats for communication
+
 ## Meetup
 
 ## Shared automated processes

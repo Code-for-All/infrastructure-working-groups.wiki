@@ -8,4 +8,4 @@ Opportunities: Software (as a Service) and API catalog, list of live servers
 
 ## civic.json, publiccode.yml, (Taiwan format)
 
-## event calendar (global events like open data week, cyber security month)
+## event calendar (global events like open data day, cyber security month)

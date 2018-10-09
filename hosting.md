@@ -1,11 +1,11 @@
-# Heroku, AWS, Google, Azure
+## Heroku, AWS, Google, Azure
 
-# Government Internal Servers (self-hosted)
+## Government Internal Servers (self-hosted)
 
-# Github
+## Github
 
-# Github Pages
+## Github Pages
 
-# Rancher
+## Rancher
 
-# "Civic Cloud" (PaaS)
+## "Civic Cloud" (PaaS)
